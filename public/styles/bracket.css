@@ -1,0 +1,76 @@
+body {
+      font-family: sans-serif;
+      padding: 20px;
+      background: #f0f0f0;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    #admin-login {
+      margin-bottom: 20px;
+    }
+
+    #admin-panel {
+      display: none;
+      margin-bottom: 20px;
+      background: #fff;
+      padding: 10px;
+      border: 2px solid #ccc;
+      border-radius: 6px;
+    }
+
+    #team-name {
+      margin-right: 10px;
+    }
+
+    .bracket-container {
+      position: relative;
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: 250px;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .round {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 60px;
+      position: relative;
+      min-height: 100%;
+    }
+
+    .match {
+      background: white;
+      border: 2px solid #ccc;
+      border-radius: 6px;
+      padding: 10px;
+      position: relative;
+      text-align: center;
+      min-height: 60px;
+    }
+
+    .admin-controls {
+      margin-top: 5px;
+    }
+
+    .champion {
+      font-weight: bold;
+      color: green;
+      margin-top: 20px;
+    }
+
+    svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .match[data-complete="true"] {
+      border-color: #4caf50;
+    }

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Traditional Tournament Bracket</title>
+  <link rel="stylesheet" href="styles/bracket.css">
+</head>
+
+<body>
+  <h1>Tournament Bracket</h1>
+
+  <!-- General User Login Button -->
+  <button id="user-login">Log In</button>
+
+  <!-- User Panel (Visible after login) -->
+  <div id="user-panel" style="display: none;">
+    <h3>Team Management</h3>
+    <input type="text" id="team-name" placeholder="Team name" />
+    <button id="add-team">Add Team</button>
+    <button id="start-tournament">Start Tournament</button>
+    <button id="reset-tournament">Reset Tournament</button>
+    <ul id="team-list"></ul>
+  </div>
+
+  <!-- Bracket Display -->
+  <div class="bracket-container" id="bracket"></div>
+  <svg id="lines"></svg>
+  <div id="champion" class="champion"></div>
+
+  <!-- Script -->
+  <script src="bracket.js"></script>
+</body>
+
+</html>
